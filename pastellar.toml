@@ -18,7 +18,7 @@
 "string.special" = "aqua"
 "string.special.symbol" = "blush"
 
-"comment" = { fg = "sage", modifiers = ["italic"] }
+"comment" = { fg = "gray", modifiers = ["italic"] }
 
 "variable" = "fg"
 "variable.parameter" = { fg = "sage", modifiers = ["italic"] }
@@ -117,6 +117,7 @@ butter = "#ffe6bb"
 sage = "#e9ecce"
 mint = "#cde9dc"
 aqua = "#c4dfe5"
+gray = "#c5c1ce"
 
 fg = "#f8f8f6"
 bg = "#1d1a22"
