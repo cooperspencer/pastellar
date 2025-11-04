@@ -1,0 +1,127 @@
+# Pastellar — pastel dream dark theme for Helix
+# by Andreas Wachter
+
+# Syntax highlighting
+"attribute" = "butter"
+
+"type" = "butter"
+"type.enum.variant" = "aqua"
+
+"constructor" = "lavender"
+
+"constant" = "butter"
+"constant.character" = "aqua"
+"constant.character.escape" = "lavender"
+
+"string" = "mint"
+"string.regexp" = "lavender"
+"string.special" = "aqua"
+"string.special.symbol" = "blush"
+
+"comment" = { fg = "sage", modifiers = ["italic"] }
+
+"variable" = "fg"
+"variable.parameter" = { fg = "sage", modifiers = ["italic"] }
+"variable.builtin" = "blush"
+"variable.other.member" = "aqua"
+
+"label" = "lavender"
+
+"punctuation" = "sage"
+"punctuation.special" = "aqua"
+
+"keyword" = "aqua"
+"keyword.control.conditional" = { fg = "aqua", modifiers = ["italic"] }
+
+"operator" = "aqua"
+
+"function" = "aqua"
+"function.macro" = "lavender"
+
+"tag" = "aqua"
+
+"namespace" = { fg = "butter", modifiers = ["italic"] }
+
+"special" = "lavender"
+
+"markup.heading.1" = "lavender"
+"markup.heading.2" = "butter"
+"markup.heading.3" = "mint"
+"markup.heading.4" = "aqua"
+"markup.heading.5" = "sage"
+"markup.heading.6" = "blush"
+"markup.list" = "mint"
+"markup.list.unchecked" = "sage"
+"markup.list.checked" = "mint"
+"markup.bold" = { fg = "blush", modifiers = ["bold"] }
+"markup.italic" = { fg = "lavender", modifiers = ["italic"] }
+"markup.link.url" = { fg = "aqua", modifiers = ["italic", "underlined"] }
+"markup.link.text" = "lavender"
+"markup.link.label" = "aqua"
+"markup.raw" = "mint"
+"markup.quote" = "lavender"
+
+"diff.plus" = "mint"
+"diff.minus" = "blush"
+"diff.delta" = "aqua"
+
+# UI
+"ui.background" = { fg = "fg", bg = "bg" }
+
+"ui.linenr" = { fg = "sage" }
+"ui.linenr.selected" = { fg = "lavender" }
+
+"ui.statusline" = { fg = "sage", bg = "bg2" }
+"ui.statusline.inactive" = { fg = "sage", bg = "bg2" }
+"ui.statusline.normal" = { fg = "bg", bg = "lavender", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "mint", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "aqua", modifiers = ["bold"] }
+
+"ui.popup" = { fg = "fg", bg = "bg2" }
+"ui.window" = { fg = "bg4" }
+"ui.help" = { fg = "sage", bg = "bg2" }
+
+"ui.bufferline" = { fg = "sage", bg = "bg2" }
+"ui.bufferline.active" = { fg = "lavender", bg = "bg", underline = { color = "lavender", style = "line" } }
+
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "fg", bg = "bg2", modifiers = ["bold"] }
+"ui.text.inactive" = { fg = "sage" }
+"ui.text.directory" = { fg = "aqua" }
+
+"ui.virtual" = "sage"
+"ui.selection" = { bg = "bg3" }
+
+"ui.cursor" = { bg = "lavender", fg = "bg" }
+
+"ui.cursorline.primary" = { bg = "bg1" }
+"ui.cursor.match" = { fg = "butter", modifiers = ["bold"] }
+
+"ui.menu" = { fg = "fg", bg = "bg2" }
+"ui.menu.selected" = { fg = "fg", bg = "bg3", modifiers = ["bold"] }
+
+"diagnostic.error" = { underline = { color = "blush", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "butter", style = "curl" } }
+"diagnostic.info" = { underline = { color = "aqua", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "mint", style = "curl" } }
+
+error = "blush"
+warning = "butter"
+info = "aqua"
+hint = "mint"
+
+[palette]
+lavender = "#f0d9ef"
+blush = "#fcdce1"
+butter = "#ffe6bb"
+sage = "#e9ecce"
+mint = "#cde9dc"
+aqua = "#c4dfe5"
+
+fg = "#f8f8f6"
+bg = "#1d1a22"
+bg1 = "#25212b"
+bg2 = "#2e2a35"
+bg3 = "#373240"
+bg4 = "#413b49"
+
