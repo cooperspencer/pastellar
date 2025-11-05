@@ -68,7 +68,7 @@
 # UI
 "ui.background" = { fg = "fg", bg = "bg" }
 
-"ui.linenr" = { fg = "sage" }
+"ui.linenr" = { fg = "gray" }
 "ui.linenr.selected" = { fg = "lavender" }
 
 "ui.statusline" = { fg = "sage", bg = "bg2" }
